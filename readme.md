@@ -37,3 +37,9 @@ Tests réalisés avec Jest
 npm init -y
 npm install jest
 npm test
+```
+
+---
+
+## Status
+✅ **Projet terminé** - 08/06/2026
